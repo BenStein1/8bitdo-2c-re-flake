@@ -1,4 +1,4 @@
-/* Controller: relay a raw 0-100 battery level over 2.4GHz for the host's unscaled % readout. Writes the battery byte (RAM 0x842e04) into spare button-word bits: low 5 -> word 19-23, high 2 -> word 29-30. L4/R4/Square (word 25-27, scanned by stock firmware) ride through r4 untouched. Replaces the scanner's finalize-store (*button_word = r4). */
+/* Controller: relay a raw 0-100 battery level over 2.4GHz for the host's unscaled % readout. Writes the battery byte (RAM 0x843415) into spare button-word bits: low 5 -> word 19-23, high 2 -> word 29-30. L4/R4/Square (word 25-27, scanned by stock firmware) ride through r4 untouched. Replaces the scanner's finalize-store (*button_word = r4). */
 .section .tramp, "ax"
 	tjl shim
 

@@ -146,7 +146,7 @@
             };
             src = ./patches/battery-ctrl.s;
             syms = {
-              battery = "0x842e04";
+              battery = "0x843415";
               button_word = "0x84342c";
             };
           };
